@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "sayed-skills": {
+      "source": { "source": "github", "repo": "Sayedfares/my-claude-skills" }
+    }
+  },
+  "enabledPlugins": {
+    "my-skills@sayed-skills": true
+  }
+}
